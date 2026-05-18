@@ -89,4 +89,4 @@ Hasil:
 
 ## Kesimpulan
 
-Program ini berhasil mengimplementasikan deteksi perubahan data profil user menggunakan algoritma MD5 sesuai dengan kebutuhan tugas. Jika terdapat perbedaan sekecil apa pun pada data, maka hash MD5 yang dihasilkan juga akan berubah.
+Program ini berhasil mengimplementasikan deteksi perubahan data profil user menggunakan algoritma MD5. Jika terdapat perbedaan sekecil apa pun pada data, maka hash MD5 yang dihasilkan juga akan berubah.
